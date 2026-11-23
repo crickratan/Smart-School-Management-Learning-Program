@@ -177,12 +177,12 @@ This project is developed by a 10-member engineering team with clear module owne
 | **1** | **Ratnakar** *(Team Leader)* | Project Manager, Payment Gateway & Admissions Developer | Project coordination, system architecture, online fee payment gateway, automated receipts, and online admission & student enrollment system | Node.js, Express.js, Payment API, MySQL, JS |
 | **2** | **Riva** | Learning Module Developer | Video lectures, downloadable notes, study material repository, and subject-wise content organization | HTML, CSS, JavaScript |
 | **3** | **Rishi** | Student Discussion Developer | Student-only peer doubt forum, topic threads, subject/chapter filters, upvoting answers, and peer collaboration tools | HTML, CSS, JS, Node.js |
-| **4** | **Lakxhyaa** | Teacher Communication Developer | Teacher doubt resolution forum, 1-on-1 student-teacher messaging, and academic query tracking | HTML, CSS, JS, Express.js |
+| **4** | **Lakshya** | Teacher Communication Developer | Teacher doubt resolution forum, 1-on-1 student-teacher messaging, and academic query tracking | HTML, CSS, JS, Express.js |
 | **5** | **Ishan** | Parent Portal Developer | Parent dashboard, digital circular notices, PTM scheduling, and student progress alerts | HTML, CSS, JS, Express.js |
-| **6** | **JEE** | Attendance & Leave System Developer | Daily class attendance marking, student leave applications, monthly attendance analytics, and shortage alerts | JavaScript, Node.js, MySQL |
-| **7** | **100mil** | Examination & Results Developer | Timed online quizzes/exams with auto-submission, automated grading, report card generation, and student achievement badges | HTML, CSS, JS, Node.js, MySQL |
+| **6** | **Aaditya** | Attendance & Leave System Developer | Daily class attendance marking, student leave applications, monthly attendance analytics, and shortage alerts | JavaScript, Node.js, MySQL |
+| **7** | **Soumil** | Examination & Results Developer | Timed online quizzes/exams with auto-submission, automated grading, report card generation, and student achievement badges | HTML, CSS, JS, Node.js, MySQL |
 | **8** | **Kanishkaa** | UI/UX & Public Website Developer | Overall UI/UX wireframing, design consistency, responsive public pages, photo gallery, faculty profiles, and school info layout | Figma, HTML, CSS, Bootstrap, JS |
-| **9** | **Nakul Soni** | Backend & Database Developer | Core relational database schema, user login, JWT/session authentication, password security, and role-based access control | Node.js, Express.js, MySQL |
+| **9** | **Nakul** | Backend & Database Developer | Core relational database schema, user login, JWT/session authentication, password security, and role-based access control | Node.js, Express.js, MySQL |
 | **10** | **Siddharth** | Integration & QA Testing Developer | Connecting frontend & backend modules, Git repository management, branch merges, API testing, bug fixing, and live deployment | Git, GitHub, JavaScript, Postman / API Testing |
 
 ---
