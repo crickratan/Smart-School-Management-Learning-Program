@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Edvantage — Digital School Platform</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="edvantage.css">
+</head>
+<body>
+
+<input class="state-input" type="checkbox" id="theme-switch" aria-label="Toggle light or dark theme">
+
+<div class="site-shell">
+  <!-- School Dispatch Header Strip -->
+  <div class="dispatch-bar">
+    <div class="container dispatch-inner">
+      <div class="dispatch-left">
+        <span class="dispatch-tag">Edvantage Digital School</span>
+        <span class="dispatch-sep">/</span>
+        <span>Academic Session 2026–27</span>
+        <span class="dispatch-sep">/</span>
+        <span>Together We Guide, Together They Grow</span>
+      </div>
+      <div class="dispatch-right">
+        <span class="live-pill">09 Portals Active</span>
+        <span>Mon–Sat · 9 AM – 5 PM</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky School Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">
+          <svg width="24" height="24" viewBox="0 0 100 100" role="img" aria-label="Edvantage mark">
+            <path class="l1" d="M14 38 L14 76 L50 86 L86 76 L86 38"/>
+            <path class="l1" d="M50 86 L50 52 M50 52 Q36 42 22 46 M50 52 Q64 42 78 46"/>
+            <path class="l2" d="M30 28 L52 18 L72 28 L52 38Z"/>
+            <path class="l2" d="M38 33 V42 L52 47 L66 42 V33"/>
+            <path class="l2" d="M44 74 L80 36 L72 34 L90 20 L88 44 L82 40 L50 78Z"/>
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <b><span>Ed</span>vantage</b>
+          <small>Smart Learning Platform</small>
+        </div>
+      </a>
+
+      <nav class="nav-main" aria-label="Primary navigation">
+        <a class="nav-link" href="#portals">All Portals</a>
+        <a class="nav-link" href="portals/learning.html">Learning</a>
+        <a class="nav-link" href="portals/doubt.html">Doubt Desk</a>
+        <a class="nav-link" href="portals/parents.html">Parents</a>
+        <a class="nav-link" href="portals/exam.html">Exam</a>
+        <details class="nav-dropdown">
+          <summary class="nav-link">Directory ▾</summary>
+          <div class="dropdown-panel">
+            <a href="portals/admission.html">Admission <span>01</span></a>
+            <a href="portals/doubt.html">Doubt <span>02</span></a>
+            <a href="portals/learning.html">Learning Module <span>03</span></a>
+            <a href="portals/teacher.html">Teacher Communication <span>04</span></a>
+            <a href="portals/discussion.html">Student Discussion <span>05</span></a>
+            <a href="portals/announcements.html">Announcement Portal <span>06</span></a>
+            <a href="portals/parents.html">Parents Portal <span>07</span></a>
+            <a href="portals/attendance.html">Attendance <span>08</span></a>
+            <a href="portals/exam.html">Exam <span>09</span></a>
+          </div>
+        </details>
+      </nav>
+
+      <div class="header-actions">
+        <label class="ctrl-btn" for="theme-switch" title="Switch light or dark theme">
+          <span class="theme-label-light">Light</span>
+          <span class="theme-label-dark">Dark</span>
+        </label>
+        <a class="btn-cta-sm" href="portals/admission.html">Apply 2026–27</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- DIGITAL SCHOOL HOMEPAGE HERO + INTERACTIVE ROLE GATEKEEPER -->
+    <section class="school-hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="kicker">
+            <span class="rule" aria-hidden="true"></span>
+            One Portal for School &amp; Home
+          </div>
+          <h1>Where every student finds an <em>advantage</em>.</h1>
+          <p class="hero-lead">
+            A unified digital school connecting lessons, doubt resolution, faculty communication, attendance logs, and exam schedules across campus and home.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="portals/admission.html">Apply for Admission →</a>
+            <a class="btn-secondary" href="#portals">Explore All 09 Portals ↓</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-cell">
+              <strong>09</strong>
+              <span>Campus portals</span>
+            </div>
+            <div class="metric-cell">
+              <strong>96.4%</strong>
+              <span>Attendance clarity</span>
+            </div>
+            <div class="metric-cell">
+              <strong>&lt; 2 hrs</strong>
+              <span>Median doubt reply</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pure-CSS Interactive Role Switcher -->
+        <aside class="campus-deck" aria-label="Quick Role Launcher">
+          <input class="state-input" type="radio" name="deck-role" id="role-student" checked>
+          <input class="state-input" type="radio" name="deck-role" id="role-parent">
+          <input class="state-input" type="radio" name="deck-role" id="role-faculty">
+
+          <div class="deck-topbar">
+            <span class="deck-title">Enter As</span>
+            <div class="role-tabs">
+              <label class="role-tab" for="role-student">Student</label>
+              <label class="role-tab" for="role-parent">Parent</label>
+              <label class="role-tab" for="role-faculty">Faculty</label>
+            </div>
+          </div>
+
+          <div class="deck-panels">
+            <!-- Student -->
+            <div class="deck-panel panel-student">
+              <div class="deck-summary">
+                <h2>Student Workspace</h2>
+                <span>● Term II Active</span>
+              </div>
+              <div class="deck-rows">
+                <a class="deck-row" href="portals/learning.html">
+                  <div class="deck-row-main">
+                    <strong>03 · Learning Module</strong>
+                    <small>Unit 04 HD lectures, notes &amp; practice sets</small>
+                  </div>
+                  <span class="badge brass">85% Mastery →</span>
+                </a>
+                <a class="deck-row" href="portals/doubt.html">
+                  <div class="deck-row-main">
+                    <strong>02 · Doubt Resolution</strong>
+                    <small>Post questions &amp; inspect verified replies</small>
+                  </div>
+                  <span class="badge sage">3 Threads →</span>
+                </a>
+                <a class="deck-row" href="portals/exam.html">
+                  <div class="deck-row-main">
+                    <strong>09 · Exam Schedule</strong>
+                    <small>Mid-term timetable &amp; mock assessments</small>
+                  </div>
+                  <span class="badge accent">Live →</span>
+                </a>
+                <a class="deck-row" href="portals/discussion.html">
+                  <div class="deck-row-main">
+                    <strong>05 · Student Discussion</strong>
+                    <small>Study circles &amp; group project forums</small>
+                  </div>
+                  <span class="badge">42 Peers →</span>
+                </a>
+              </div>
+              <div class="deck-footer">
+                <em>Learn, connect, advance</em>
+                <a class="mono" href="#portals" style="color:var(--accent);">All 09 Features ↓</a>
+              </div>
+            </div>
+
+            <!-- Parent -->
+            <div class="deck-panel panel-parent">
+              <div class="deck-summary">
+                <h2>Parent &amp; Home Desk</h2>
+                <span>● Synced 24×7</span>
+              </div>
+              <div class="deck-rows">
+                <a class="deck-row" href="portals/parents.html">
+                  <div class="deck-row-main">
+                    <strong>07 · Parents Portal</strong>
+                    <small>Term report cards, fee ledger &amp; mentor notes</small>
+                  </div>
+                  <span class="badge sage">Updated →</span>
+                </a>
+                <a class="deck-row" href="portals/attendance.html">
+                  <div class="deck-row-main">
+                    <strong>08 · Attendance Log</strong>
+                    <small>Daily presence logs &amp; subject eligibility</small>
+                  </div>
+                  <span class="badge brass">96.4% →</span>
+                </a>
+                <a class="deck-row" href="portals/teacher.html">
+                  <div class="deck-row-main">
+                    <strong>04 · Teacher Communication</strong>
+                    <small>Book 15-min PTM slots &amp; message faculty</small>
+                  </div>
+                  <span class="badge accent">Book PTM →</span>
+                </a>
+                <a class="deck-row" href="portals/announcements.html">
+                  <div class="deck-row-main">
+                    <strong>06 · Announcement Portal</strong>
+                    <small>Admissions, exam &amp; PTM circulars</small>
+                  </div>
+                  <span class="badge">3 Notices →</span>
+                </a>
+              </div>
+              <div class="deck-footer">
+                <em>Together We Guide, Together They Grow</em>
+                <a class="mono" href="#portals" style="color:var(--accent);">All 09 Features ↓</a>
+              </div>
+            </div>
+
+            <!-- Faculty -->
+            <div class="deck-panel panel-faculty">
+              <div class="deck-summary">
+                <h2>Faculty Desk</h2>
+                <span>● Mon–Sat Online</span>
+              </div>
+              <div class="deck-rows">
+                <a class="deck-row" href="portals/doubt.html">
+                  <div class="deck-row-main">
+                    <strong>02 · Doubt Queue</strong>
+                    <small>Verify physics, math &amp; chemistry threads</small>
+                  </div>
+                  <span class="badge accent">Reply →</span>
+                </a>
+                <a class="deck-row" href="portals/teacher.html">
+                  <div class="deck-row-main">
+                    <strong>04 · PTM &amp; Feedback</strong>
+                    <small>Consultation schedule &amp; progress remarks</small>
+                  </div>
+                  <span class="badge brass">6 Slots →</span>
+                </a>
+                <a class="deck-row" href="portals/attendance.html">
+                  <div class="deck-row-main">
+                    <strong>08 · Daily Attendance</strong>
+                    <small>Session register &amp; leave approvals</small>
+                  </div>
+                  <span class="badge sage">Synced →</span>
+                </a>
+                <a class="deck-row" href="portals/announcements.html">
+                  <div class="deck-row-main">
+                    <strong>06 · Publish Notice</strong>
+                    <small>Campus circulars &amp; holiday schedules</small>
+                  </div>
+                  <span class="badge">Open →</span>
+                </a>
+              </div>
+              <div class="deck-footer">
+                <em>One Portal for School &amp; Home</em>
+                <a class="mono" href="#portals" style="color:var(--accent);">All 09 Features ↓</a>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 9 SCHOOL PORTALS DIRECTORY -->
+    <section class="portals-stage" id="portals">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-index">Digital School Directory</span>
+            <h2>Select a <em>Feature</em> to Open.</h2>
+          </div>
+          <p class="section-sub">
+            Filter by role or switch layouts below. Clicking any feature opens its dedicated workspace.
+          </p>
+        </div>
+
+        <input class="state-input" type="radio" name="portal-cat" id="cat-all" checked>
+        <input class="state-input" type="radio" name="portal-cat" id="cat-academics">
+        <input class="state-input" type="radio" name="portal-cat" id="cat-community">
+        <input class="state-input" type="radio" name="portal-cat" id="cat-admin">
+        <input class="state-input" type="radio" name="portal-view" id="view-bento" checked>
+        <input class="state-input" type="radio" name="portal-view" id="view-list">
+
+        <div class="toolbar">
+          <div class="filter-group">
+            <label class="filter-btn" for="cat-all">All Portals (9)</label>
+            <label class="filter-btn" for="cat-academics">Academics</label>
+            <label class="filter-btn" for="cat-community">Community</label>
+            <label class="filter-btn" for="cat-admin">Admin &amp; Home</label>
+          </div>
+          <div class="view-switch">
+            <label class="view-btn" for="view-bento">Bento Grid</label>
+            <label class="view-btn" for="view-list">Compact Index</label>
+          </div>
+        </div>
+
+        <div class="feature-grid">
+          <!-- 03 Learning Module -->
+          <a class="feature-card span-6" href="portals/learning.html" data-cat="academics">
+            <div class="fc-top">
+              <span class="fc-num">03 / LEARNING</span>
+              <span class="fc-tag">Academics</span>
+            </div>
+            <div class="fc-body">
+              <h3>Learning Module</h3>
+              <p>Curated video lessons, structured chapter notes and interactive practice sets by subject.</p>
+            </div>
+            <div class="card-widget" aria-hidden="true">
+              <div class="mini-bars">
+                <div class="mini-bar-row"><span class="mono">Mathematics</span><div class="mini-bar-track"><div class="mini-bar-fill" style="width:88%"></div></div><span class="mono">88%</span></div>
+                <div class="mini-bar-row"><span class="mono">Physics</span><div class="mini-bar-track"><div class="mini-bar-fill brass" style="width:74%"></div></div><span class="mono">74%</span></div>
+                <div class="mini-bar-row"><span class="mono">Chemistry</span><div class="mini-bar-track"><div class="mini-bar-fill sage" style="width:92%"></div></div><span class="mono">92%</span></div>
+              </div>
+            </div>
+            <div class="fc-foot">
+              <span>Unit 04 · 12 HD Lessons</span>
+              <span class="fc-arrow">Open Portal →</span>
+            </div>
+          </a>
+
+          <!-- 09 Exam -->
+          <a class="feature-card span-6" href="portals/exam.html" data-cat="academics">
+            <div class="fc-top">
+              <span class="fc-num">09 / EXAM</span>
+              <span class="fc-tag">Academics</span>
+            </div>
+            <div class="fc-body">
+              <h3>Exam</h3>
+              <p>Assessment schedules, online proctored tests, report cards and cohort rankings.</p>
+            </div>
+            <div class="card-widget" aria-hidden="true">
+              <div class="mini-schedule">
+                <div class="mini-slot"><b>MON · 09:30</b><span>Mathematics II</span></div>
+                <div class="mini-slot"><b>WED · 09:30</b><span>Physics Optics</span></div>
+                <div class="mini-slot"><b>FRI · 09:30</b><span>Organic Chem</span></div>
+              </div>
+            </div>
+            <div class="fc-foot">
+              <span style="color:var(--sage);">● Mid-Term Timetable Live</span>
+              <span class="fc-arrow">Open Portal →</span>
+            </div>
+          </a>
+
+          <!-- 01 Admission -->
+          <a class="feature-card span-6" href="portals/admission.html" data-cat="admin">
+            <div class="fc-top">
+              <span class="fc-num">01 / ADMISSION</span>
+              <span class="fc-tag">Admin &amp; Home</span>
+            </div>
+            <div class="fc-body">
+              <h3>Admission</h3>
+              <p>Apply online, upload documents and track your application status in real time.</p>
+            </div>
+            <div class="card-widget" aria-hidden="true">
+              <div class="mini-steps">
+                <div class="mini-step done"><b>STEP 01</b><span>Online Form</span></div>
+                <div class="mini-step done"><b>STEP 02</b><span>Doc Verify</span></div>
+                <div class="mini-step"><b>STEP 03</b><span>Seat Confirm</span></div>
+              </div>
+            </div>
+            <div class="fc-foot">
+              <span style="color:var(--accent);">2026–27 Session Open</span>
+              <span class="fc-arrow">Open Portal →</span>
+            </div>
+          </a>
+
+          <!-- 08 Attendance -->
+          <a class="feature-card span-6" href="portals/attendance.html" data-cat="admin">
+            <div class="fc-top">
+              <span class="fc-num">08 / ATTENDANCE</span>
+              <span class="fc-tag">Admin &amp; Home</span>
+            </div>
+            <div class="fc-body">
+              <h3>Attendance</h3>
+              <p>Daily presence logs, subject-wise eligibility alerts and monthly summaries.</p>
+            </div>
+            <div class="card-widget" aria-hidden="true">
+              <div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:11px;">
+                <span>LAST 14 SESSIONS</span><span style="color:var(--sage);">13/14 PRESENT (96.4%)</span>
+              </div>
+              <div class="mini-dots">
+                <span class="mini-dot"></span><span class="mini-dot"></span><span class="mini-dot"></span><span class="mini-dot"></span>
+                <span class="mini-dot abs"></span><span class="mini-dot"></span><span class="mini-dot"></span><span class="mini-dot"></span>
+                <span class="mini-dot"></span><span class="mini-dot"></span><span class="mini-dot"></span><span class="mini-dot"></span>
+                <span class="mini-dot"></span><span class="mini-dot"></span>
+              </div>
+            </div>
+            <div class="fc-foot">
+              <span>5 / 5 Days This Week</span>
+              <span class="fc-arrow">Open Portal →</span>
+            </div>
+          </a>
+
+          <!-- 02 Doubt -->
+          <a class="feature-card" href="portals/doubt.html" data-cat="academics">
+            <div class="fc-top">
+              <span class="fc-num">02 / DOUBT</span>
+              <span class="fc-tag">Academics</span>
+            </div>
+            <div class="fc-body">
+              <h3>Doubt</h3>
+              <p>Post subject questions and receive verified answers from teachers and peers.</p>
+            </div>
+            <div class="fc-foot">
+              <span style="color:var(--sage);">3 Mentor Replies</span>
+              <span class="fc-arrow">Open →</span>
+            </div>
+          </a>
+
+          <!-- 04 Teacher Communication -->
+          <a class="feature-card" href="portals/teacher.html" data-cat="community">
+            <div class="fc-top">
+              <span class="fc-num">04 / FACULTY</span>
+              <span class="fc-tag">Community</span>
+            </div>
+            <div class="fc-body">
+              <h3>Teacher Communication Portal</h3>
+              <p>Message subject faculty directly, share feedback and book one-on-one meetings.</p>
+            </div>
+            <div class="fc-foot">
+              <span style="color:var(--brass);">PTM Slots Open</span>
+              <span class="fc-arrow">Open →</span>
+            </div>
+          </a>
+
+          <!-- 05 Student Discussion -->
+          <a class="feature-card" href="portals/discussion.html" data-cat="community">
+            <div class="fc-top">
+              <span class="fc-num">05 / CIRCLES</span>
+              <span class="fc-tag">Community</span>
+            </div>
+            <div class="fc-body">
+              <h3>Student Discussion</h3>
+              <p>Collaborative group forums for projects, research topics and peer study circles.</p>
+            </div>
+            <div class="fc-foot">
+              <span>42 Active Peers</span>
+              <span class="fc-arrow">Open →</span>
+            </div>
+          </a>
+
+          <!-- 06 Announcement Portal -->
+          <a class="feature-card span-6" href="portals/announcements.html" data-cat="community">
+            <div class="fc-top">
+              <span class="fc-num">06 / CIRCULARS</span>
+              <span class="fc-tag">Community</span>
+            </div>
+            <div class="fc-body">
+              <h3>Announcement Portal</h3>
+              <p>Official notices, cultural events, circulars and holiday calendars in one feed.</p>
+            </div>
+            <div class="fc-foot">
+              <span style="color:var(--accent);">3 Pinned Circulars</span>
+              <span class="fc-arrow">Open Portal →</span>
+            </div>
+          </a>
+
+          <!-- 07 Parents Portal -->
+          <a class="feature-card span-6" href="portals/parents.html" data-cat="admin">
+            <div class="fc-top">
+              <span class="fc-num">07 / FAMILY</span>
+              <span class="fc-tag">Admin &amp; Home</span>
+            </div>
+            <div class="fc-body">
+              <h3>Parents Portal</h3>
+              <p>Term progress reports, fee statements and real-time mentor updates at home.</p>
+            </div>
+            <div class="fc-foot">
+              <span style="color:var(--sage);">Synced to Home</span>
+              <span class="fc-arrow">Open Portal →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="school-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Edvantage</h4>
+          <p style="font-family:var(--font-serif);font-style:italic;font-size:20px;color:var(--text);margin:0 0 6px;">
+            Together We Guide, Together They Grow
+          </p>
+          <p style="color:var(--muted);max-width:340px;">Smart Learning Platform — one portal for school and home.</p>
+        </div>
+        <div>
+          <h4>Contact Info</h4>
+          <p>Phone: +91 00000 00000</p>
+          <p>Email: <a href="mailto:support@edvantage.edu">support@edvantage.edu</a></p>
+          <p>Address: Your address, City, State</p>
+        </div>
+        <div>
+          <h4>Office Hours</h4>
+          <p>Mon–Sat, 9 AM – 5 PM</p>
+          <p style="color:var(--muted);font-size:12.5px;">Digital portals remain accessible 24/7.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Edvantage Smart Learning Platform</span>
+        <span>Learn, connect, advance</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+</body>
+</html>
