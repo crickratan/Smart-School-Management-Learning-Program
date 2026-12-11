@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Discussion - Edvantage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="topBar">Together We Guide, Together They Grow</div>
+
+<div id="siteHeader">
+  <div id="logoBox"><h1>Edvantage</h1><div id="logoSubtitle">Smart Learning Platform</div></div>
+  <div id="headerTagline"><b>Learn · Connect · Advance</b><br>A complete school and classroom portal</div>
+</div>
+
+<div id="mainMenu"><ul>
+  <li><a href="index.html">Home</a></li>
+  <li><a href="admission.html">Admission</a></li>
+  <li><a href="doubt.html">Doubt</a></li>
+  <li><a href="learning.html">Learning Module</a></li>
+  <li><a href="teacher.html">Teacher Communication</a></li>
+  <li><a href="discussion.html" class="currentPage">Student Discussion</a></li>
+  <li><a href="announcement.html">Announcement</a></li>
+  <li><a href="parents.html">Parents Portal</a></li>
+  <li><a href="attendance.html">Attendance</a></li>
+  <li><a href="exam.html">Exam</a></li>
+  <li><a href="contact.html">Contact Info</a></li>
+</ul></div>
+
+<div class="pageSection grayBackground">
+  <h2 class="sectionTitle">05 · Student Discussion Circles</h2>
+  <p class="sectionSubtitle">Work together in moderated groups for projects, research and subject study circles. <span class="smallBadge badgeGreen">42 Peers Online</span></p>
+  <div class="twoColumns">
+    <div class="leftColumn"><div class="panelBox">
+      <div class="panelTop"><h3>Active Study Circles</h3><span class="smallBadge">Moderated</span></div>
+      <div class="filterButtons">
+        <label class="filterOption"><input type="radio" name="studyCircle" value="science" checked onchange="filterItems(this)"> Science Olympiad (42)</label>
+        <label class="filterOption"><input type="radio" name="studyCircle" value="project" onchange="filterItems(this)"> Project Group</label>
+        <label class="filterOption"><input type="radio" name="studyCircle" value="debate" onchange="filterItems(this)"> Debate and Literary Club</label>
+      </div>
+      <div class="filterItem" data-group="studyCircle" data-category="science"><small>SCIENCE OLYMPIAD CIRCLE · 42 Active Peers</small><h4>Wave Optics and Calculus Problem Set</h4><p>Peers are sharing derivation notes and mock questions before mid-term week.</p></div>
+      <div class="filterItem" data-group="studyCircle" data-category="project"><small>PROJECT GROUP · Shared Notes</small><h4>Term II Lab Investigation and Slide Outline</h4><p>Share lab data, documents and checkpoints with mentors.</p></div>
+      <div class="filterItem" data-group="studyCircle" data-category="debate"><small>DEBATE AND LITERARY CLUB · Weekly Prompts</small><h4>Weekly Essay and Debate Topic</h4><p>Submit reading reflections and prepare notes for the Friday forum.</p></div>
+    </div></div>
+    <div class="rightColumn"><div class="panelBox"><h3>Join a Study Circle</h3>
+      <form novalidate onsubmit="return checkForm(this)">
+        <label for="circleSelect">Circle</label>
+        <select id="circleSelect"><option>Science Olympiad Circle</option><option>Project Group Collaboration</option><option>Debate and Literary Club</option></select>
+        <label for="circlePostInput">Topic / Contribution</label>
+        <textarea id="circlePostInput" required placeholder="Share a topic or study note..."></textarea>
+        <br><button class="bigButton">Post to Circle</button>
+        <div class="formMessage"></div>
+      </form></div></div>
+  </div>
+</div>
+
+<div id="siteFooter">
+  <div><h4>Edvantage</h4><p>Learn · Connect · Advance</p></div>
+  <div><h4>Contact Info</h4><p>Phone: +91 00000 00000</p><p>Email: support@edvantage.edu</p><p>Your address, City, State</p></div>
+  <div><h4>Hours</h4><p>Mon-Sat, 9 AM - 5 PM</p></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
