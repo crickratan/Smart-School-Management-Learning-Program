@@ -1,0 +1,457 @@
+/* edvantage school website css */
+/* colors: dark slate backgrounds, peach text, mauve for highlights */
+
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background-color:#2a2733;
+  color:#f4e1d2;
+  font-size:15px;
+}
+
+a{
+  color:#b393af;
+  text-decoration:none;
+}
+
+/* top strip */
+#topBar{
+  background-color:#4a4654;
+  color:#f4e1d2;
+  text-align:center;
+  padding:8px;
+  font-size:16px;
+}
+
+#siteHeader{
+  padding:15px 40px;
+  overflow:hidden;
+  border-bottom:2px solid #b393af;
+}
+
+#logoBox{
+  float:left;
+}
+#logoBox h1{
+  margin:0;
+  font-size:34px;
+  color:#b393af;
+}
+#logoSubtitle{
+  color:#f4e1d2;
+  font-size:13px;
+}
+
+#headerTagline{
+  float:right;
+  text-align:right;
+  margin-top:5px;
+}
+#headerTagline b{
+  color:#b393af;
+  font-size:19px;
+}
+
+/* menu */
+#mainMenu{
+  background-color:#3a3644;
+  border-bottom:2px solid #b393af;
+  clear:both;
+  padding:0px;
+  width:100%;
+}
+#mainMenu ul{
+  list-style:none;
+  margin:0;
+  padding:0 20px;
+  overflow:auto;
+  white-space:nowrap;
+}
+#mainMenu li{
+  display:inline-block;
+}
+#mainMenu a{
+  display:block;
+  padding:14px 12px;
+  color:#f4e1d2;
+  font-size:14px;
+}
+#mainMenu a:hover{
+  background-color:#6c6876;
+}
+.currentPage{
+  background-color:#b393af;
+  color:#2a2733 !important;
+  font-weight:bold;
+}
+
+/* home page big box */
+#heroBox{
+  background-color:#4a4654;
+  color:#f4e1d2;
+  padding:60px 40px;
+  overflow:hidden;
+  border-bottom:4px solid #b393af;
+}
+#heroBox h1{
+  font-size:50px;
+  margin:0 0 10px 0;
+}
+#heroBox h1 span{
+  color:#b393af;
+  text-decoration:underline;
+}
+#heroBox p{
+  font-size:18px;
+  width:500px;
+}
+.bigButton{
+  display:inline-block;
+  background-color:#b393af;
+  color:#2a2733;
+  padding:12px 22px;
+  border:none;
+  border-radius:5px;
+  font-size:15px;
+  font-weight:bold;
+  margin-right:10px;
+  margin-top:10px;
+  cursor:pointer;
+}
+.bigButton:hover{
+  background-color:#f4e1d2;
+}
+.outlineButton{
+  display:inline-block;
+  border:2px solid #f4e1d2;
+  color:#f4e1d2;
+  padding:10px 22px;
+  border-radius:5px;
+  margin-top:10px;
+}
+
+.pageSection{
+  padding:40px;
+}
+.grayBackground{
+  background-color:#332f3c;
+}
+.sectionTitle{
+  font-size:28px;
+  color:#b393af;
+  margin-bottom:5px;
+}
+.sectionSubtitle{
+  color:#f4e1d2;
+  margin-bottom:25px;
+  width:700px;
+}
+
+/* home cards */
+.cardGrid{
+  overflow:hidden;
+}
+.homeCard{
+  float:left;
+  width:220px;
+  height:110px;
+  border:2px solid #b393af;
+  background-color:#3a3644;
+  padding:15px;
+  margin:0 15px 15px 0;
+  color:#f4e1d2;
+}
+.homeCard:hover{
+  background-color:#4a4654;
+}
+.homeCard h3{
+  margin:5px 0;
+  color:#b393af;
+}
+.homeCard p{
+  font-size:13px;
+  margin:0;
+}
+
+/* two columns layout */
+.twoColumns{
+  overflow:hidden;
+}
+.leftColumn{
+  float:left;
+  width:60%;
+}
+.rightColumn{
+  float:right;
+  width:36%;
+}
+
+.panelBox{
+  background-color:#3a3644;
+  border:2px solid #b393af;
+  padding:18px;
+  margin-bottom:15px;
+}
+.panelBox h3{
+  color:#b393af;
+  margin-top:0;
+  font-size:17px;
+}
+.panelTop{
+  overflow:hidden;
+  margin-bottom:10px;
+}
+.panelTop h3{
+  float:left;
+  margin:0;
+}
+.panelTop .smallBadge{
+  float:right;
+}
+
+.smallBadge{
+  display:inline-block;
+  border:1px solid #f4e1d2;
+  color:#f4e1d2;
+  font-size:12px;
+  padding:2px 8px;
+  border-radius:10px;
+}
+.badgeGreen{
+  border-color:#b393af;
+  color:#b393af;
+}
+.badgeOrange{
+  border-color:#b393af;
+  border-style:dashed;
+  color:#b393af;
+}
+.badgeFilled{
+  background-color:#b393af;
+  color:#2a2733;
+  border-color:#b393af;
+}
+
+.infoRow{
+  padding:10px 0;
+  border-bottom:1px solid #6c6876;
+  overflow:hidden;
+}
+.infoRow span:first-child{
+  float:left;
+}
+.infoRow span:last-child{
+  float:right;
+}
+
+.paragraphText{
+  color:#f4e1d2;
+  margin-bottom:12px;
+}
+
+/* admission steps */
+.stepBox{
+  display:inline-block;
+  width:30%;
+  border:1px solid #6c6876;
+  padding:10px;
+  margin-right:1%;
+  margin-bottom:10px;
+  font-size:13px;
+}
+.stepDone{
+  border-color:#b393af;
+  background-color:#4a4654;
+}
+
+/* forms */
+label{
+  display:block;
+  font-weight:bold;
+  font-size:13px;
+  margin-top:10px;
+  margin-bottom:3px;
+}
+input[type=text], input[type=tel], input[type=date], select, textarea{
+  width:95%;
+  padding:8px;
+  border:1px solid #6c6876;
+  background-color:#2a2733;
+  color:#f4e1d2;
+  font-size:14px;
+}
+textarea{
+  height:70px;
+}
+.checkboxLabel{
+  font-weight:normal;
+}
+
+/* filter buttons */
+.filterButtons{
+  margin-bottom:15px;
+}
+.filterOption{
+  display:inline-block;
+  border:1px solid #6c6876;
+  padding:6px 12px;
+  margin:0 5px 5px 0;
+  font-weight:normal;
+  background-color:#4a4654;
+  cursor:pointer;
+}
+.filterOption:hover{
+  background-color:#b393af;
+  color:#2a2733;
+}
+.filterItem{
+  border:1px solid #6c6876;
+  padding:12px;
+  margin-bottom:10px;
+}
+.filterItem small{
+  color:#b393af;
+  font-size:11px;
+}
+.filterItem h4{
+  margin:5px 0;
+  color:#f4e1d2;
+}
+.filterItem p{
+  margin:0;
+}
+
+/* dropdown boxes */
+.accordion{
+  border:1px solid #6c6876;
+  margin-bottom:8px;
+  padding:10px;
+}
+.accordion summary{
+  cursor:pointer;
+  font-weight:bold;
+}
+.accordion div{
+  margin-top:8px;
+}
+
+/* progress bars */
+.barRow{
+  margin:10px 0;
+  font-size:13px;
+}
+.barTrack{
+  width:100%;
+  height:10px;
+  background-color:#2a2733;
+}
+.barFill{
+  height:10px;
+  background-color:#6c6876;
+}
+.barFillGreen{
+  height:10px;
+  background-color:#b393af;
+}
+.barFillOrange{
+  height:10px;
+  background-color:#f4e1d2;
+}
+
+/* attendance */
+.dayBox{
+  display:inline-block;
+  width:50px;
+  text-align:center;
+  border:1px solid #b393af;
+  color:#b393af;
+  padding:6px 2px;
+  margin:0 5px 5px 0;
+  font-weight:bold;
+}
+.dayBox span{
+  display:block;
+  font-size:10px;
+  font-weight:normal;
+}
+.leaveDay{
+  border-style:dashed;
+  border-color:#f4e1d2;
+  color:#f4e1d2;
+}
+
+/* ptm slots */
+.slotOption{
+  display:inline-block;
+  width:45%;
+  border:1px solid #6c6876;
+  padding:10px;
+  margin:0 5px 8px 0;
+  font-weight:normal;
+  font-size:13px;
+}
+.slotOption b{
+  color:#b393af;
+}
+
+/* exam table */
+.tableWrapper{
+  overflow:auto;
+}
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+th, td{
+  border:1px solid #6c6876;
+  padding:8px;
+  text-align:left;
+  white-space:nowrap;
+}
+th{
+  background-color:#4a4654;
+  font-size:12px;
+}
+
+.statBox{
+  display:inline-block;
+  border:1px solid #6c6876;
+  padding:10px;
+  margin:0 8px 10px 0;
+  font-size:12px;
+}
+.statBox b{
+  display:block;
+  font-size:22px;
+  color:#b393af;
+}
+
+#siteFooter{
+  background-color:#4a4654;
+  color:#f4e1d2;
+  padding:30px 40px;
+  overflow:hidden;
+  border-top:4px solid #b393af;
+}
+#siteFooter div{
+  float:left;
+  width:30%;
+}
+#siteFooter p{
+  margin:3px 0;
+  font-size:14px;
+}
+
+@media (max-width:700px){
+  .leftColumn, .rightColumn{
+    float:none;
+    width:100%;
+  }
+  #logoBox, #headerTagline{
+    float:none;
+    text-align:left;
+  }
+  #heroBox p, .sectionSubtitle{
+    width:auto;
+  }
+}
