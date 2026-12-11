@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning Module - Edvantage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="topBar">Together We Guide, Together They Grow</div>
+
+<div id="siteHeader">
+  <div id="logoBox"><h1>Edvantage</h1><div id="logoSubtitle">Smart Learning Platform</div></div>
+  <div id="headerTagline"><b>Learn · Connect · Advance</b><br>A complete school and classroom portal</div>
+</div>
+
+<div id="mainMenu"><ul>
+  <li><a href="index.html">Home</a></li>
+  <li><a href="admission.html">Admission</a></li>
+  <li><a href="doubt.html">Doubt</a></li>
+  <li><a href="learning.html" class="currentPage">Learning Module</a></li>
+  <li><a href="teacher.html">Teacher Communication</a></li>
+  <li><a href="discussion.html">Student Discussion</a></li>
+  <li><a href="announcement.html">Announcement</a></li>
+  <li><a href="parents.html">Parents Portal</a></li>
+  <li><a href="attendance.html">Attendance</a></li>
+  <li><a href="exam.html">Exam</a></li>
+  <li><a href="contact.html">Contact Info</a></li>
+</ul></div>
+
+<div class="pageSection grayBackground">
+  <h2 class="sectionTitle">03 · Learning Module</h2>
+  <p class="sectionSubtitle">Watch video lessons, download revision notes and do practice sets for each subject. <span class="smallBadge badgeOrange">85% Practice Mastery</span></p>
+  <div class="twoColumns">
+    <div class="leftColumn"><div class="panelBox">
+      <div class="panelTop"><h3>Browse Curriculum by Subject</h3><span class="smallBadge">Unit 04 Active</span></div>
+      <div class="filterButtons">
+        <label class="filterOption"><input type="radio" name="learningSubject" value="maths" checked onchange="filterItems(this)"> Mathematics (88%)</label>
+        <label class="filterOption"><input type="radio" name="learningSubject" value="physics" onchange="filterItems(this)"> Physics (74%)</label>
+        <label class="filterOption"><input type="radio" name="learningSubject" value="chemistry" onchange="filterItems(this)"> Chemistry (92%)</label>
+      </div>
+      <div class="filterItem" data-group="learningSubject" data-category="maths">
+        <details class="accordion"><summary>Unit 04 · Integral Calculus</summary><div>Video lectures on integration by parts, definite integrals and area under curves, with weekly PDF notes.</div></details>
+        <details class="accordion"><summary>Revision Notes and Formula Sheets</summary><div>Chapter summaries by Dr. R. Sharma for mid-term revision.</div></details>
+        <details class="accordion"><summary>Practice Set · Calculus</summary><div>25 problems with step-by-step solutions.</div></details>
+      </div>
+      <div class="filterItem" data-group="learningSubject" data-category="physics">
+        <details class="accordion"><summary>Unit 04 · Wave Optics</summary><div>Lab demos and derivations for YDSE fringe width, diffraction and polarization by Prof. A. Nair.</div></details>
+        <details class="accordion"><summary>Revision Notes and Ray Diagrams</summary><div>Diagrams and numerical problems for Paper PHY-201.</div></details>
+        <details class="accordion"><summary>Practice Set · Optics</summary><div>Timed numerical drills for the mid-term.</div></details>
+      </div>
+      <div class="filterItem" data-group="learningSubject" data-category="chemistry">
+        <details class="accordion"><summary>Unit 04 · Organic Reaction Mechanisms</summary><div>Walkthroughs on SN1/SN2, carbocation stability and stereochemistry by Ms. M. Verma.</div></details>
+        <details class="accordion"><summary>Revision Notes and Reagent Charts</summary><div>Mechanism maps and PDF handouts for Paper CHM-208.</div></details>
+        <details class="accordion"><summary>Practice Set · Organic</summary><div>Synthesis problems and checkpoint quizzes.</div></details>
+      </div>
+    </div></div>
+    <div class="rightColumn">
+      <div class="panelBox"><h3>Subject Mastery</h3>
+        <div class="barRow">Mathematics - 88%<div class="barTrack"><div class="barFill" style="width:88%"></div></div></div>
+        <div class="barRow">Physics - 74%<div class="barTrack"><div class="barFillOrange" style="width:74%"></div></div></div>
+        <div class="barRow">Chemistry - 92%<div class="barTrack"><div class="barFillGreen" style="width:92%"></div></div></div></div>
+      <div class="panelBox"><h3>Module Summary</h3>
+        <div class="infoRow"><span>Unit 04 · Video Lectures</span><span class="smallBadge">12 HD Lessons</span></div>
+        <div class="infoRow"><span>Revision Notes</span><span class="smallBadge">Updated Weekly</span></div>
+        <div class="infoRow"><span>Practice Sets</span><span class="smallBadge badgeGreen">85% Mastery</span></div></div>
+    </div>
+  </div>
+</div>
+
+<div id="siteFooter">
+  <div><h4>Edvantage</h4><p>Learn · Connect · Advance</p></div>
+  <div><h4>Contact Info</h4><p>Phone: +91 00000 00000</p><p>Email: support@edvantage.edu</p><p>Your address, City, State</p></div>
+  <div><h4>Hours</h4><p>Mon-Sat, 9 AM - 5 PM</p></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
