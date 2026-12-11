@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doubt - Edvantage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="topBar">Together We Guide, Together They Grow</div>
+
+<div id="siteHeader">
+  <div id="logoBox"><h1>Edvantage</h1><div id="logoSubtitle">Smart Learning Platform</div></div>
+  <div id="headerTagline"><b>Learn · Connect · Advance</b><br>A complete school and classroom portal</div>
+</div>
+
+<div id="mainMenu"><ul>
+  <li><a href="index.html">Home</a></li>
+  <li><a href="admission.html">Admission</a></li>
+  <li><a href="doubt.html" class="currentPage">Doubt</a></li>
+  <li><a href="learning.html">Learning Module</a></li>
+  <li><a href="teacher.html">Teacher Communication</a></li>
+  <li><a href="discussion.html">Student Discussion</a></li>
+  <li><a href="announcement.html">Announcement</a></li>
+  <li><a href="parents.html">Parents Portal</a></li>
+  <li><a href="attendance.html">Attendance</a></li>
+  <li><a href="exam.html">Exam</a></li>
+  <li><a href="contact.html">Contact Info</a></li>
+</ul></div>
+
+<div class="pageSection">
+  <h2 class="sectionTitle">02 · Doubt Resolution Desk</h2>
+  <p class="sectionSubtitle">Post subject questions and get step-by-step answers from teachers and peers. <span class="smallBadge badgeGreen">Median Reply: under 2 hrs</span></p>
+  <div class="twoColumns">
+    <div class="leftColumn"><div class="panelBox">
+      <div class="panelTop"><h3>Threads by Subject</h3><span class="smallBadge">3 Active Subjects</span></div>
+      <div class="filterButtons">
+        <label class="filterOption"><input type="radio" name="doubtSubject" value="all" checked onchange="filterItems(this)"> All</label>
+        <label class="filterOption"><input type="radio" name="doubtSubject" value="physics" onchange="filterItems(this)"> Physics</label>
+        <label class="filterOption"><input type="radio" name="doubtSubject" value="maths" onchange="filterItems(this)"> Mathematics</label>
+        <label class="filterOption"><input type="radio" name="doubtSubject" value="chemistry" onchange="filterItems(this)"> Chemistry</label>
+      </div>
+      <div class="filterItem" data-group="doubtSubject" data-category="physics"><small>PHYSICS · WAVE OPTICS · AARAV (GRADE XI)</small><h4>Why does fringe width increase when screen distance D increases in YDSE?</h4><p>Answer by Prof. Nair: fringe width = λD/d, so it is directly proportional to D.</p></div>
+      <div class="filterItem" data-group="doubtSubject" data-category="maths"><small>MATHEMATICS · CALCULUS · MEERA (GRADE XII)</small><h4>Integrating x·eˣ dx without sign errors</h4><p>Answer by Dr. Sharma: use integration by parts with u = x and dv = eˣ dx, giving eˣ(x - 1) + C.</p></div>
+      <div class="filterItem" data-group="doubtSubject" data-category="chemistry"><small>CHEMISTRY · ORGANIC · ROHAN (GRADE XI)</small><h4>Why is a tertiary carbocation more stable in SN1 reactions?</h4><p>Answer by Ms. Verma: hyperconjugation and the +I effect of the alkyl groups stabilize it.</p></div>
+    </div></div>
+    <div class="rightColumn">
+      <div class="panelBox"><h3>Post a Question</h3>
+        <form novalidate onsubmit="return checkForm(this)">
+          <label for="doubtSubjectSelect">Subject</label>
+          <select id="doubtSubjectSelect"><option>Mathematics · Calculus</option><option>Physics · Wave Optics</option><option>Chemistry · Organic</option></select>
+          <label for="doubtTitleInput">Question Title</label>
+          <input type="text" id="doubtTitleInput" required placeholder="Enter your doubt">
+          <label for="doubtStepsInput">Steps you tried</label>
+          <textarea id="doubtStepsInput" placeholder="Where did you get stuck..."></textarea>
+          <br><button class="bigButton">Submit Question</button>
+          <div class="formMessage"></div>
+        </form></div>
+      <div class="panelBox"><h3>Subject Queue Status</h3>
+        <div class="infoRow"><span>Mathematics · Calculus</span><span class="smallBadge">3 Mentor Replies</span></div>
+        <div class="infoRow"><span>Physics · Optics</span><span class="smallBadge badgeGreen">Solved</span></div>
+        <div class="infoRow"><span>Chemistry · Organic</span><span class="smallBadge badgeOrange">Active Thread</span></div></div>
+    </div>
+  </div>
+</div>
+
+<div id="siteFooter">
+  <div><h4>Edvantage</h4><p>Learn · Connect · Advance</p></div>
+  <div><h4>Contact Info</h4><p>Phone: +91 00000 00000</p><p>Email: support@edvantage.edu</p><p>Your address, City, State</p></div>
+  <div><h4>Hours</h4><p>Mon-Sat, 9 AM - 5 PM</p></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
