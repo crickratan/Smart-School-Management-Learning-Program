@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teacher Communication - Edvantage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="topBar">Together We Guide, Together They Grow</div>
+
+<div id="siteHeader">
+  <div id="logoBox"><h1>Edvantage</h1><div id="logoSubtitle">Smart Learning Platform</div></div>
+  <div id="headerTagline"><b>Learn · Connect · Advance</b><br>A complete school and classroom portal</div>
+</div>
+
+<div id="mainMenu"><ul>
+  <li><a href="index.html">Home</a></li>
+  <li><a href="admission.html">Admission</a></li>
+  <li><a href="doubt.html">Doubt</a></li>
+  <li><a href="learning.html">Learning Module</a></li>
+  <li><a href="teacher.html" class="currentPage">Teacher Communication</a></li>
+  <li><a href="discussion.html">Student Discussion</a></li>
+  <li><a href="announcement.html">Announcement</a></li>
+  <li><a href="parents.html">Parents Portal</a></li>
+  <li><a href="attendance.html">Attendance</a></li>
+  <li><a href="exam.html">Exam</a></li>
+  <li><a href="contact.html">Contact Info</a></li>
+</ul></div>
+
+<div class="pageSection">
+  <h2 class="sectionTitle">04 · Teacher Communication</h2>
+  <p class="sectionSubtitle">Message teachers, read progress remarks and book a 15-minute Parent-Teacher Meeting slot. <span class="smallBadge badgeOrange">PTM Slots Available This Week</span></p>
+  <div class="twoColumns">
+    <div class="leftColumn"><div class="panelBox">
+      <div class="panelTop"><h3>Book a 15-Minute PTM Slot</h3><span class="smallBadge badgeGreen">Synced to Parents Portal</span></div>
+      <form novalidate onsubmit="return bookSlot(this)">
+        <label class="slotOption"><input type="radio" name="ptmSlot" checked> <b>Thu · 16:00</b><br>Dr. R. Sharma (Math)</label>
+        <label class="slotOption"><input type="radio" name="ptmSlot"> <b>Thu · 16:30</b><br>Prof. A. Nair (Physics)</label>
+        <label class="slotOption"><input type="radio" name="ptmSlot"> <b>Fri · 15:15</b><br>Ms. M. Verma (Chem)</label>
+        <label class="slotOption"><input type="radio" name="ptmSlot"> <b>Fri · 16:00</b><br>Class Mentor Desk</label>
+        <label class="slotOption"><input type="radio" name="ptmSlot"> <b>Sat · 10:30</b><br>Academic Coordinator</label>
+        <label class="slotOption"><input type="radio" name="ptmSlot"> <b>Sat · 11:15</b><br>Parents Helpdesk</label>
+        <br><button class="bigButton">Confirm Slot</button>
+        <div class="formMessage"></div>
+      </form>
+    </div></div>
+    <div class="rightColumn">
+      <div class="panelBox"><h3>Message a Teacher</h3>
+        <form novalidate onsubmit="return checkForm(this)">
+          <label for="teacherSelect">Teacher</label>
+          <select id="teacherSelect"><option>Class Mentor Desk</option><option>Dr. R. Sharma (Mathematics)</option><option>Prof. A. Nair (Physics)</option><option>Ms. M. Verma (Chemistry)</option></select>
+          <label for="teacherMessageInput">Message</label>
+          <textarea id="teacherMessageInput" required placeholder="Write a note to the teacher..."></textarea>
+          <br><button class="bigButton">Send Message</button>
+          <div class="formMessage"></div>
+        </form></div>
+      <div class="panelBox"><h3>Desk Availability</h3>
+        <div class="infoRow"><span>Class Mentor Desk</span><span class="smallBadge badgeGreen">Online · Mon-Sat</span></div>
+        <div class="infoRow"><span>PTM Slots</span><span class="smallBadge badgeOrange">Available</span></div>
+        <div class="infoRow"><span>Progress Remarks</span><span class="smallBadge">Synced to Home</span></div></div>
+    </div>
+  </div>
+</div>
+
+<div id="siteFooter">
+  <div><h4>Edvantage</h4><p>Learn · Connect · Advance</p></div>
+  <div><h4>Contact Info</h4><p>Phone: +91 00000 00000</p><p>Email: support@edvantage.edu</p><p>Your address, City, State</p></div>
+  <div><h4>Hours</h4><p>Mon-Sat, 9 AM - 5 PM</p></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
