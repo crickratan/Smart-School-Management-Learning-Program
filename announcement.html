@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Announcement - Edvantage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="topBar">Together We Guide, Together They Grow</div>
+
+<div id="siteHeader">
+  <div id="logoBox"><h1>Edvantage</h1><div id="logoSubtitle">Smart Learning Platform</div></div>
+  <div id="headerTagline"><b>Learn · Connect · Advance</b><br>A complete school and classroom portal</div>
+</div>
+
+<div id="mainMenu"><ul>
+  <li><a href="index.html">Home</a></li>
+  <li><a href="admission.html">Admission</a></li>
+  <li><a href="doubt.html">Doubt</a></li>
+  <li><a href="learning.html">Learning Module</a></li>
+  <li><a href="teacher.html">Teacher Communication</a></li>
+  <li><a href="discussion.html">Student Discussion</a></li>
+  <li><a href="announcement.html" class="currentPage">Announcement</a></li>
+  <li><a href="parents.html">Parents Portal</a></li>
+  <li><a href="attendance.html">Attendance</a></li>
+  <li><a href="exam.html">Exam</a></li>
+  <li><a href="contact.html">Contact Info</a></li>
+</ul></div>
+
+<div class="pageSection">
+  <h2 class="sectionTitle">06 · Official Announcements</h2>
+  <p class="sectionSubtitle">Notices, events, circulars, exam updates and holidays from the academic office. <span class="smallBadge badgeFilled">3 Pinned Notices</span></p>
+  <div class="twoColumns">
+    <div class="leftColumn"><div class="panelBox">
+      <div class="panelTop"><h3>Latest Circulars</h3><span class="smallBadge">Verified</span></div>
+      <div class="filterButtons">
+        <label class="filterOption"><input type="radio" name="noticeType" value="all" checked onchange="filterItems(this)"> All</label>
+        <label class="filterOption"><input type="radio" name="noticeType" value="admissions" onchange="filterItems(this)"> Admissions</label>
+        <label class="filterOption"><input type="radio" name="noticeType" value="exam" onchange="filterItems(this)"> Examination</label>
+        <label class="filterOption"><input type="radio" name="noticeType" value="ptm" onchange="filterItems(this)"> PTM</label>
+      </div>
+      <div class="filterItem" data-group="noticeType" data-category="admissions"><small>01 · ADMISSIONS OFFICE (Pinned)</small><h4>Admissions open for the next academic session</h4><p>Registration forms and scholarship guidelines are live. <a href="admission.html">Open Admission Portal</a></p></div>
+      <div class="filterItem" data-group="noticeType" data-category="exam"><small>02 · EXAMINATION CELL (Published)</small><h4>Mid-term exam timetable is in the Exam portal</h4><p>Check room allocations and admit cards before exam week. <a href="exam.html">Open Exam Portal</a></p></div>
+      <div class="filterItem" data-group="noticeType" data-category="ptm"><small>03 · PARENT-TEACHER CONNECT (Booking Open)</small><h4>PTM slots can be booked this week</h4><p>Reserve a 15-minute slot with a teacher. <a href="teacher.html">Book PTM Slot</a></p></div>
+    </div></div>
+    <div class="rightColumn">
+      <div class="panelBox"><h3>Pinned Summary</h3>
+        <div class="infoRow"><span>Admissions</span><span class="smallBadge badgeFilled">Pinned</span></div>
+        <div class="infoRow"><span>Mid-Term Timetable</span><span class="smallBadge">Published</span></div>
+        <div class="infoRow"><span>Parent-Teacher Meeting</span><span class="smallBadge badgeGreen">Booking Open</span></div></div>
+      <div class="panelBox"><h3>Office Hours</h3><p class="paragraphText">Mon-Sat, 9 AM - 5 PM. Circulars are available 24/7.</p></div>
+    </div>
+  </div>
+</div>
+
+<div id="siteFooter">
+  <div><h4>Edvantage</h4><p>Learn · Connect · Advance</p></div>
+  <div><h4>Contact Info</h4><p>Phone: +91 00000 00000</p><p>Email: support@edvantage.edu</p><p>Your address, City, State</p></div>
+  <div><h4>Hours</h4><p>Mon-Sat, 9 AM - 5 PM</p></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
