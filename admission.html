@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admission - Edvantage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="topBar">Together We Guide, Together They Grow</div>
+
+<div id="siteHeader">
+  <div id="logoBox"><h1>Edvantage</h1><div id="logoSubtitle">Smart Learning Platform</div></div>
+  <div id="headerTagline"><b>Learn · Connect · Advance</b><br>A complete school and classroom portal</div>
+</div>
+
+<div id="mainMenu"><ul>
+  <li><a href="index.html">Home</a></li>
+  <li><a href="admission.html" class="currentPage">Admission</a></li>
+  <li><a href="doubt.html">Doubt</a></li>
+  <li><a href="learning.html">Learning Module</a></li>
+  <li><a href="teacher.html">Teacher Communication</a></li>
+  <li><a href="discussion.html">Student Discussion</a></li>
+  <li><a href="announcement.html">Announcement</a></li>
+  <li><a href="parents.html">Parents Portal</a></li>
+  <li><a href="attendance.html">Attendance</a></li>
+  <li><a href="exam.html">Exam</a></li>
+  <li><a href="contact.html">Contact Info</a></li>
+</ul></div>
+
+<div class="pageSection grayBackground">
+  <h2 class="sectionTitle">01 · Online Admission</h2>
+  <p class="sectionSubtitle">Apply online, upload documents and track your application. Session 2026-27 · <b>Applications Open</b>.</p>
+  <div class="twoColumns">
+    <div class="leftColumn">
+      <div class="panelBox">
+        <div class="panelTop"><h3>Application Progress Tracker</h3><span class="smallBadge badgeGreen">Real-Time Status</span></div>
+        <div class="stepBox stepDone"><b>STEP 01</b><br>Online Form</div>
+        <div class="stepBox stepDone"><b>STEP 02</b><br>Document Verification</div>
+        <div class="stepBox"><b>STEP 03</b><br>Seat Confirmation</div>
+        <div class="infoRow"><span>Academic Session 2026-27</span><span class="smallBadge badgeFilled">Applications Open</span></div>
+        <div class="infoRow"><span>Scholarship Eligibility Guidelines</span><span class="smallBadge">Available</span></div>
+        <div class="infoRow"><span>Document Verification Slots</span><span class="smallBadge badgeGreen">Online Upload Ready</span></div>
+      </div>
+      <div class="panelBox">
+        <div class="panelTop"><h3>Start New Application</h3><span class="smallBadge">Admission Desk</span></div>
+        <form novalidate onsubmit="return checkForm(this)">
+          <label for="applicantNameInput">Applicant Full Name</label>
+          <input type="text" id="applicantNameInput" required oninput="removeNonLetters(this)" maxlength="40" placeholder="Enter student full name">
+          <label for="gradeSelect">Grade Applying For</label>
+          <select id="gradeSelect"><option>Grade IX</option><option>Grade X</option><option>Grade XI - Science</option><option>Grade XII - Science</option></select>
+          <label for="parentPhoneInput">Parent / Guardian Contact</label>
+          <input type="tel" id="parentPhoneInput" required oninput="removeLettersFromPhone(this)" maxlength="16" placeholder="+91 00000 00000">
+          <label>Document Checklist</label>
+          <label class="checkboxLabel"><input type="checkbox" checked required> Previous Report Card</label>
+          <label class="checkboxLabel"><input type="checkbox" checked required> Birth Certificate / Identity Proof</label>
+          <label class="checkboxLabel"><input type="checkbox"> Transfer Certificate (if applicable)</label>
+          <br><button class="bigButton">Submit Admission Application</button>
+          <div class="formMessage"></div>
+        </form>
+      </div>
+    </div>
+    <div class="rightColumn">
+      <div class="panelBox"><h3>Admissions Notice</h3>
+        <p class="paragraphText">Admissions are open for the next academic session. Registration forms, scholarship guidelines and verification slots are live.</p>
+        <a class="bigButton" href="announcement.html">View Circulars</a></div>
+      <div class="panelBox"><h3>Admissions Office</h3>
+        <div class="infoRow"><span>Hours</span><span>Mon-Sat, 9 AM - 5 PM</span></div>
+        <div class="infoRow"><span>Phone</span><span>+91 00000 00000</span></div>
+        <div class="infoRow"><span>Email</span><span>support@edvantage.edu</span></div></div>
+    </div>
+  </div>
+</div>
+
+<div id="siteFooter">
+  <div><h4>Edvantage</h4><p>Learn · Connect · Advance</p></div>
+  <div><h4>Contact Info</h4><p>Phone: +91 00000 00000</p><p>Email: support@edvantage.edu</p><p>Your address, City, State</p></div>
+  <div><h4>Hours</h4><p>Mon-Sat, 9 AM - 5 PM</p></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
